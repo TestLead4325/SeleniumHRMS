@@ -1,0 +1,9 @@
+
+<suite name="Suite">
+  <test thread-count="5" name="PracticeTest">
+    <classes>
+      <class name="Testpackage.TestPIMPage"/>
+      <class name="Testpackage.TestLoginPage"/>
+    </classes>
+  </test> <!-- PracticeTest -->
+</suite> <!-- Suite -->
